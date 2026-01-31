@@ -157,16 +157,13 @@ Write-Host "Using Quarto: $quartoExe"
 
 Ensure-PdfEngine -QuartoExe $quartoExe
 
-# Pick up "chapter" files by default: 00-*.md, 01-*.md, etc.
-# Exclude helper files like README.md or -TableOfContents.md.
-$mdFiles = Get-ChildItem -LiteralPath $docs.Path -File -Filter '*.md' |
-  Where-Object {
-    $_.Name -match '^[0-9]{2}-.*\.md$'
-  } |
-  Sort-Object Name
+
+
+# Include all .md files in the DocsPath folder, sorted by name, always as an array
+$mdFiles = @(Get-ChildItem -LiteralPath $docs.Path -File -Filter '*.md' | Sort-Object Name)
 
 if (-not $mdFiles -or $mdFiles.Count -eq 0) {
-  throw "No numbered .md files found in: $($docs.Path)"
+  throw "No .md files found in: $($docs.Path)"
 }
 
 # Build a temporary combined .qmd that includes all the .md files.
