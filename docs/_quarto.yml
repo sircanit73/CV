@@ -1,9 +1,0 @@
-project:
-  type: book
-  title: "Caravan Parking Project"
-  output-dir: "_output"
-
-book:
-  chapters:
-    - "index.md"
-    - "00-TableOfContents.md"
