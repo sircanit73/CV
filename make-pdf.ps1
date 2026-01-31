@@ -1,0 +1,1 @@
+.\scripts\render-all-md-to-single-pdf.ps1 -DocsPath .\docs -OutputFileName cv.pdf

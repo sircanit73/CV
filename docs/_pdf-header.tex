@@ -1,0 +1,116 @@
+% PDF tweaks to improve table readability
+% Goal: avoid automatic hyphenation that splits words (e.g., "Respon-" + "sabilidad"),
+% especially inside tables.
+
+\usepackage{microtype}
+\usepackage{etoolbox}
+\usepackage[none]{hyphenat} % disable automatic hyphenation
+
+% URLs - allow line breaks
+\usepackage[hyphens]{url}
+\usepackage{hyperref}
+\hypersetup{
+  breaklinks=true,
+  colorlinks=true,
+  linkcolor=blue,
+  urlcolor=blue
+}
+\urlstyle{same}
+
+% Tables
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{tabularx}
+
+% Strongly discourage hyphenation everywhere (belt + suspenders)
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+% Allow LaTeX more flexibility to avoid overfull lines *without* inserting hyphens
+\tolerance=2000
+\emergencystretch=3em
+
+% Tables: be more forgiving with spacing to avoid forced hyphenation
+\renewcommand{\arraystretch}{1.15}  % Back to original readable spacing
+\setlength{\tabcolsep}{4pt}         % Back to original spacing
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+
+\AtBeginEnvironment{longtable}{\scriptsize\sloppy}  % Back to small (more readable than footnotesize)
+\AtBeginEnvironment{tabular}{\scriptsize\sloppy}
+\AtBeginEnvironment{tabularx}{\scriptsize\sloppy}
+\AtBeginEnvironment{table}{\scriptsize\sloppy}
+
+% Direct page header redefinition that works with Quarto
+\usepackage{fancyhdr}
+\usepackage{xcolor}
+
+% Define gray color
+\definecolor{headergray}{gray}{0.6}
+
+% Override Quarto's page style
+\fancypagestyle{plain}{%
+  \fancyhf{}
+  \fancyhead[L]{\thepage}
+  \fancyhead[R]{\footnotesize\textcolor{headergray}{%
+    \ifnum\value{section}=0 Índice\else
+    \ifnum\value{section}=1 Punto 1 de 14: Resumen para el banco\else
+    \ifnum\value{section}=2 Punto 2 de 14: Solicitud de financiación\else
+    \ifnum\value{section}=3 Punto 3 de 14: Resumen ejecutivo\else
+    \ifnum\value{section}=4 Punto 4 de 14: Desglose de CAPEX\else
+    \ifnum\value{section}=5 Punto 5 de 14: Cronograma del proyecto\else
+    \ifnum\value{section}=6 Punto 6 de 14: Modelo financiero\else
+    \ifnum\value{section}=7 Punto 7 de 14: Mercado y ubicación\else
+    \ifnum\value{section}=8 Punto 8 de 14: Operaciones y cumplimiento\else
+    \ifnum\value{section}=9 Punto 9 de 14: Marketing y ventas\else
+    \ifnum\value{section}=10 Punto 10 de 14: Riesgos y mitigaciones\else
+    \ifnum\value{section}=11 Punto 11 de 14: DAFO (SWOT) — Actualizado\else
+    \ifnum\value{section}=12 Punto 12 de 14: Benchmark de competidores\else
+    \ifnum\value{section}=13 Punto 13 de 14: Análisis de ocupación\else
+    \ifnum\value{section}=14 Punto 14 de 14: Apéndices y adjuntos\else
+    Punto \thesection\ de 14\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi
+  }}
+  \renewcommand{\headrulewidth}{0.4pt}
+  \renewcommand{\footrulewidth}{0pt}
+}
+
+% Apply to all pages
+\pagestyle{plain}
+\thispagestyle{plain}
+
+% Force this style on section pages
+\let\ps@plain\ps@plain
+
+% Reducir el espaciado entre líneas para disminuir el número de páginas
+\setstretch{0.9} % Reducir el interlineado
+\renewcommand{\baselinestretch}{0.9} % Ajustar el espaciado base entre líneas
+
+% Reducir el espaciado entre filas de tablas
+\renewcommand{\arraystretch}{1.1} % Reducir el espaciado entre filas
+
+% Reducir márgenes para aprovechar más el espacio
+\usepackage[a4paper, margin=1cm, includeheadfoot]{geometry} % Configuración estricta de márgenes
+
+% Ajustar el texto para que se alinee mejor con los márgenes
+\setlength{\parindent}{0pt} % Eliminar sangría de párrafos
+\setlength{\parskip}{0.5em} % Espaciado entre párrafos
+
+% Asegurar que el paquete titlesec se cargue correctamente
+\usepackage{sectsty}
+\sectionfont{\vspace{-0.5em}} % Reducir espacio antes de las secciones
+\subsectionfont{\vspace{-0.3em}} % Reducir espacio antes de las subsecciones
+\subsubsectionfont{\vspace{-0.2em}} % Reducir espacio antes de las subsubsecciones
+
+% Reducir aún más el tamaño de la fuente y el interlineado
+\renewcommand{\normalsize}{\fontsize{9}{11}\selectfont} % Reducir tamaño de fuente general
+\setstretch{0.9} % Reducir interlineado
+
+% Reducir espaciado entre párrafos y elementos de listas
+\setlength{\parskip}{0.3em} % Reducir espaciado entre párrafos
+\setlength{\itemsep}{0pt} % Reducir espaciado entre elementos de listas
+\setlength{\parsep}{0pt} % Reducir espaciado entre párrafos en listas
+
+% Optimizar diseño de tablas
+\renewcommand{\arraystretch}{1.1} % Reducir espaciado entre filas de tablas
+\setlength{\tabcolsep}{3pt} % Reducir espaciado entre columnas de tablas
