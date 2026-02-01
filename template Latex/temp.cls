@@ -9,14 +9,14 @@
 
 \usepackage[english]{babel}
 \usepackage[utf8x]{inputenc}
-\usepackage[default,scale=0.95]{opensans}
+\usepackage[default,scale=1.1]{opensans}
 \usepackage[T1]{fontenc}
 
 \usepackage[protrusion=true,expansion=true]{microtype}
 \usepackage{amsmath,amsfonts,amsthm}    
 \usepackage[pdftex]{graphicx}
 \usepackage{wrapfig}
-\usepackage[hmargin=1.25cm, vmargin=0.7cm]{geometry}
+\usepackage[hmargin=1.25cm, vmargin=1cm]{geometry}
 \usepackage[usenames,dvipsnames]{xcolor}
 
 \usepackage{sidecap}
@@ -95,11 +95,11 @@
  }
 
 \newcommand{\flag}[1]{
-	\includegraphics[height=9pt, width= 15pt]{#1}
+	\includegraphics[height=12pt, width= 18pt]{#1}
 }     
 
 \newcommand{\software}[1]{
-	\includegraphics[height=9pt]{#1}
+	\includegraphics[height=15pt, width= 15pt]{#1}
 }  
 
 \newcommand{\softwareb}[1]{
