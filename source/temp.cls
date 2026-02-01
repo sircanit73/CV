@@ -95,11 +95,11 @@
  }
 
 \newcommand{\flag}[1]{
-	\includegraphics[height=9pt, width= 15pt]{#1}
+	\includegraphics[height=12pt, width= 18pt]{#1}
 }     
 
 \newcommand{\software}[1]{
-	\includegraphics[height=9pt]{#1}
+	\includegraphics[height=15pt, width= 15pt]{#1}
 }  
 
 \newcommand{\softwareb}[1]{
