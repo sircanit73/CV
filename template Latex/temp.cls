@@ -27,8 +27,8 @@
 
 \usepackage[
     colorlinks=true,
-    urlcolor=blue!60,
-    linkcolor=blue!60,   % Añadimos esto para enlaces internos
+    urlcolor=blue!60!white,
+    linkcolor=blue!60!white,   % Añadimos esto para enlaces internos
     pdfborder={0 0 0},
     pdfborderstyle={/S/U/W 0},
     pdfhighlight=/N,
@@ -60,8 +60,8 @@
 \newcommand{\sepspace}{\vspace*{1em}}		% Vertical space macro
 
 \newcommand{\MyName}[1]{ % Name 
-		 \huge \usefont{OT1}{phv}{b}{n} \hfill \textcolor{headings}{#1}
-		\par \normalsize \normalfont}
+         \huge \usefont{OT1}{phv}{b}{n} \textcolor{headings}{#1}
+        \par \normalsize \normalfont}
 
 
 \newcommand{\NewPart}[1]{\section*{ \color{headings} \uppercase{#1}}}

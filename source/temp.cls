@@ -60,8 +60,8 @@
 \newcommand{\sepspace}{\vspace*{1em}}		% Vertical space macro
 
 \newcommand{\MyName}[1]{ % Name 
-		 \huge \usefont{OT1}{phv}{b}{n} \hfill \textcolor{headings}{#1}
-		\par \normalsize \normalfont}
+         \huge \usefont{OT1}{phv}{b}{n} \textcolor{headings}{#1}
+        \par \normalsize \normalfont}
 
 
 \newcommand{\NewPart}[1]{\section*{ \color{headings} \uppercase{#1}}}
