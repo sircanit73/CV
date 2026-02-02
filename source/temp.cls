@@ -24,6 +24,18 @@
 \usepackage{url}
 \usepackage{float}
 
+
+\usepackage[
+    colorlinks=true,
+    urlcolor=blue!60!white,
+    linkcolor=blue!60!white,   % Añadimos esto para enlaces internos
+    pdfborder={0 0 0},
+    pdfborderstyle={/S/U/W 0},
+    pdfhighlight=/N,
+    pdfdisplaydoctitle=true % Ayuda a limpiar la renderización en algunos visores
+]{hyperref}
+
+
 \frenchspacing              % Better looking spacings after periods
 \pagestyle{empty}           % No pagenumbers/headers/footers
 
