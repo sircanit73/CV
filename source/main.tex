@@ -3,35 +3,39 @@
 
 % Header: Name left, contact right; intro text centered
 
+
 \noindent
 \begin{minipage}{0.55\linewidth}
    \MyName{ Cristina Bernal Martinez}
 \end{minipage}%
+\hspace{0.5em}% reduce space between name and contact
 \begin{minipage}{0.44\linewidth}
    \raggedleft
-   sircanit.dev@gmail.com\\
+   \href{mailto:sircanit.dev@gmail.com}{sircanit.dev@gmail.com}\\
    +44 7391759040\\
    +34 626093315\\
    LL55 3EH
 \end{minipage}
 
-
+% Reduce space before profile section
+\vspace*{-1em}
 % New section: Profile/Description
 \NewPart{About me}{ }
 \noindent
 \begin{minipage}[t]{0.95\textwidth}
-\setlength{\baselineskip}{1.3\baselineskip}% more line spacing
+\setlength{\baselineskip}{1.15\baselineskip}% slightly more compact
 I'm a curious person, hard-working, and fast-learning. Sociable, flexible, and quick to adapt. Fluent in three languages, with experience translating between English, Spanish, and Italian.
 I like being resourceful and efficient. I can bring strong teamwork and leadership abilities to the role. Passionate about continuous self-learning, including Chinese (traditional) and programming (Scratch, Visual Studio Code, \href{https://github.com/sircanit73}{GitHub}, Fork, Latex).
 \end{minipage}
-
-
 
 
 \NewPart{Education}{}
 \noindent
 
 
+\EducationEntry{NVQ Level 3 Health and Social Care}{2025}{\href{https://www.cityandguilds.com/qualifications-and-apprenticeships/health-and-social-care/children-and-young-people/}{City & Guilds}, UK}{Completed NVQ Level 3 in Health and Social Care (Children and Young People).}{IMG/nvq}
+
+\sepspace
 
 \EducationEntry{Official Master in Mediation}{2018-2019}{\href{https://www.um.es/}{University of Murcia}, Spain}{Completed advanced course in mediation skills, conflict resolution, and HR management. Developed practical skills through case studies and group projects.}{ICONS/umu}
 
@@ -43,9 +47,10 @@ I like being resourceful and efficient. I can bring strong teamwork and leadersh
 
 \sepspace
 
-\EducationEntry{Psychology Degree}{2009-2013}{\href{https://www.ucam.edu/}{San Antonio Catholic University}, Murcia, Spain}{Studied core areas of psychology including cognitive, social, and developmental psychology. Completed research projects and practical placements.}{ICONS/ucam}
+\EducationEntry{Psychology Degree}{2009-2013}{\href{https://www.ucam.edu/}{San Antonio Catholic University}, Spain}{Studied core areas of psychology including cognitive, social, and developmental psychology. Completed research projects and practical placements.}{ICONS/ucam}
 
 \sepspace
+
 
 \EducationEntry{International Bachelor}{2006-2008}{\href{https://ellimonarinternational.com/}{The Limonar International School}, Spain}{Achieved International Bachelor with emphasis on languages and sciences. Participated in extracurricular activities and leadership roles.}{ICONS/elis}
 
@@ -63,7 +68,7 @@ I like being resourceful and efficient. I can bring strong teamwork and leadersh
 \end{minipage}%
 %
 \hspace{0.5cm}%
-\begin{minipage}[t]{0.25\textwidth}
+\begin{minipage}[t]{0.15\textwidth}
 \begin{tabular}[t]{@{}l@{\hspace{0.5em}}l@{}}
 \software{IMG/surf}   & Surfing. Amateur.\\
 \software{IMG/climb}   & Climbing. Climbing Wall Instructor since 2022.\\
@@ -76,7 +81,7 @@ I like being resourceful and efficient. I can bring strong teamwork and leadersh
 \begin{center}
 \hspace{1cm}%
 \begin{tabular}{@{}l@{\hspace{0.5em}}l@{}}
-\software{IMG/nvq}   & Level 2 Health and Social Care: Core 2025 (Children and Young People).\\
+% \software{IMG/nvq}   & NVQ Level 3 Health and Social Care: (Children and Young People).\\
 \software{IMG/soft/microsoft}   & Microsoft Office Suite. Advanced: Word, Excel, PowerPoint.\\
 \software{IMG/soft/outlook}   & Outlook. Professional email and calendar management.\\
 \software{IMG/soft/teams}   & Teams. Remote collaboration, meetings, and chat.\\
