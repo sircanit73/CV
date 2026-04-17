@@ -79,32 +79,36 @@
 		\hspace{1.5em} #2 \par}    % Entry value	
         
         
-\newcommand{\workEntry}[5]{		     
-    	\begin{minipage}{0.08\linewidth}
- 		\includegraphics[width=1.2cm] {#5}
-		\end{minipage}%                 
-        \begin{minipage}{0.84\linewidth}  
-    	\noindent {\color{subheadings}\bfseries\uppercase {#1}}, {\color{subheadings}\textit{#3}}  
-        \hfill  {\color{headings}\fontsize{10pt}{12pt}#2}   
-        \par   	
-        \noindent\hangindent=2em\hangafter=0 \small #4 % Description
-		\normalsize \par         
-        \end{minipage}         
+\newcommand{\workEntry}[5]{
+	\begin{minipage}[t]{0.08\linewidth}
+		\vspace{0pt}% align top
+		\includegraphics[width=1.2cm]{#5}
+	\end{minipage}%
+	\begin{minipage}[t]{0.84\linewidth}
+		\vspace{0pt}% align top
+		\noindent {\color{subheadings}\bfseries\uppercase{#1}}, {\color{subheadings}\textit{#3}}
+		\hfill {\color{headings}\fontsize{10pt}{12pt}#2}
+		\par
+		\noindent\hangindent=1em\hangafter=0 \small #4 % Description
+		\normalsize \par
+	\end{minipage}
 }
         
-\newcommand{\EducationEntry}[5]{     
-    	\begin{minipage}{0.08\linewidth}
- 		\includegraphics[width=1.2cm] {#5}
-		\end{minipage}%                    
-        \begin{minipage}{0.84\linewidth}  
-    	\noindent {\color{subheadings}\bfseries\uppercase {#1}} 
-        \hfill {\color{headings}\fontsize{10pt}{12pt}#2}
-		\par   	
-		\noindent {\color{subheadings}\textit{#3}} \par 
-        \noindent\hangindent=2em\hangafter=0 \small #4 % Description
-		\normalsize \par         
-        \end{minipage}        
- }
+\newcommand{\EducationEntry}[5]{
+	\begin{minipage}[t]{0.08\linewidth}
+		\vspace{0pt}% align top
+		\includegraphics[width=1.2cm]{#5}
+	\end{minipage}%
+	\begin{minipage}[t]{0.84\linewidth}
+		\vspace{0pt}% align top
+		\noindent {\color{subheadings}\bfseries\uppercase{#1}}
+		\hfill {\color{headings}\fontsize{10pt}{12pt}#2}
+		\par
+		\noindent {\color{subheadings}\textit{#3}} \par
+		\noindent\hangindent=1em\hangafter=0 \small #4 % Description
+		\normalsize \par
+	\end{minipage}
+}
 
 \newcommand{\flag}[1]{
 	\includegraphics[height=12pt, width= 18pt]{#1}
