@@ -89,8 +89,8 @@
 		\noindent {\color{subheadings}\bfseries\uppercase{#1}}, {\color{subheadings}\textit{#3}}
 		\hfill {\color{headings}\fontsize{10pt}{12pt}#2}
 		\par
-		\noindent\hangindent=1em\hangafter=0 \small #4 % Description
-		\normalsize \par
+		\noindent\hangindent=1em\hangafter=0 \normalsize #4 % Description
+		\par
 	\end{minipage}
 }
         
