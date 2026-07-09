@@ -31,6 +31,8 @@
 \definecolor{light-grey}{gray}{0.83}
 \definecolor{dark-grey}{gray}{0.3}
 \definecolor{text-grey}{gray}{.08}
+\definecolor{title-blue}{RGB}{123,183,221}
+\definecolor{name-blue}{RGB}{23,76,128}
 
 \DeclareRobustCommand{\ebseries}{\fontseries{eb}\selectfont}
 \DeclareTextFontCommand{\texteb}{\ebseries}
@@ -80,8 +82,8 @@
 % TODO EBSERIES
 % sans serif sections
 \titleformat {\section}{
-    \bfseries \vspace{2pt} \raggedright \large % header section
-}{}{0em}{}[\color{light-grey} {\titlerule[2pt]} \vspace{-4pt}]
+  \color{title-blue} \bfseries \vspace{2pt} \raggedright \large % header section
+}{}{0em}{}[\color{title-blue} {\titlerule[2pt]} \vspace{-4pt}]
 
 % only for pdflatex
 % Ensure that generate pdf is machine readable/ATS parsable
@@ -137,7 +139,7 @@
 
 %----------HEADING----------
 \begin{center}
-    \textbf{\Huge Cristina Bernal Martinez} \\ \vspace{5pt}
+  \textbf{\textcolor{name-blue}{\Huge Cristina Bernal Martinez}} \\ \vspace{5pt}
     \small \faBriefcase \hspace{2pt} \texttt{Certified Project Manager} \hspace{1pt} $|$
     \hspace{1pt} \faPhone* \texttt{+44 739 175 9040} \hspace{1pt} $|$
     \hspace{1pt} \faPhone* \texttt{+34 626 09 33 15} \\
